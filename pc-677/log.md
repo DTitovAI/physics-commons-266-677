@@ -1,0 +1,7 @@
+# Research log, 3 December 2026
+
+Read the founding statement, Fritz and Seifert, the coarse-grained trajectory literature and the materials of issues 13 and 124. The existing contributions cover the onset of asymmetry with full-rate recovery, direction-blind inference and sensors that localize the microscopic site or plane.
+
+Explored a binary chiral circular word alternating with a common separator. Enumerating the first three bit moves gave unequal weights 1089 and 361 at clockwise probability 3/4. A direct path around one period and a three-site lift had identical observations and boundary sites but different winding. This gave strict information loss for every nonzero drift. A single asymmetric word alone did not give a rate certificate. We used a tilted finite matrix for the lower bound and periodically revealed the hidden endpoints for the upper bound.
+
+The preliminary six-microscopic-step upper bound equaled the entire microscopic rate. We extended the blocks to 24 steps, derived the weak-bias lower bound from the sign of the equilibrium block covariances, then replaced floating-point sums and Perron estimates with outward rational bounds. Ran **python3 -B verify.py**. The independent sign-path enumeration agreed for 2, 6 and 12 microscopic steps. The larger block and fixed acceptance inequalities are in the proof and saved output. The verification program is contributed with the proof. The catalog routes this problem to expert review.

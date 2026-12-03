@@ -1,0 +1,15 @@
+{
+  "microscopic_steps_per_block": 24,
+  "binary_words": 8192,
+  "endpoint_word_cells": 73620,
+  "direct_path_cross_checks_pairs": [
+    1,
+    3,
+    6
+  ],
+  "weak_drive_fraction_lower_approx": 0.06422562983629088,
+  "weak_drive_fraction_upper_approx": 0.33187441783971044,
+  "p_3_4_nats_per_step_lower_approx": 0.039149653834587135,
+  "p_3_4_nats_per_step_upper_approx": 0.1546482703557441,
+  "certified_by_rational_comparisons": true
+}

@@ -1,0 +1,28 @@
+{
+  "identity": {
+    "before": 2.0,
+    "after": 2.0,
+    "loss": 0.0
+  },
+  "discard_qubit": {
+    "before": 2.0,
+    "after": 0.0,
+    "loss": 2.0
+  },
+  "erasure_0.37": {
+    "before": 2.0,
+    "after": 1.26,
+    "loss": 0.74
+  },
+  "qubit_pauli": {
+    "before": 2.0,
+    "after": 0.493433813,
+    "loss": 1.506566187
+  },
+  "amplitude_damping_nonuniform_input": {
+    "before": 1.8883071788,
+    "after": 1.2836283382,
+    "loss": 0.6046788405
+  },
+  "minimum_slack_twelve_random_mixed_states": 0.3960867179
+}
