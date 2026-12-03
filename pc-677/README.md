@@ -34,6 +34,14 @@ U_k=D\big(P_b(i,w,j)\,\Vert\,P_{-b}(i,w,j)\big)/k. \tag{2}
 $$
 Data processing gives $s_Y\le U_k$. For $k=12$ start at physical site 2, numbering from zero. It carries bit 0, site 3 carries $C$, and site 4 carries bit 1. A clockwise lap of the twelve-site motif has a second lift obtained by reading every $0,C,1$ as sites $2,3,4$ respectively. Both paths start and finish at the same index modulo twelve. Their signed displacements are 12 and 0, so their likelihood ratios differ for $b\ne0$. Strict log-sum in this positive-probability cell gives $U_{12}<s$. Taking more data outside that block cannot remove the ambiguity since (2) already gives the boundary indices to the observer.
 
+## Sharp identification within the homogeneous generator family
+
+Suppose the sensor motif is known, while the pitch, number of repeats, signed drift and diffusivity may vary among homogeneous Brownian rings. The observed difference $\delta=\Pr(0101)-\Pr(1010)$ is obtained by starting at a bit and ignoring separators. The equation $p^6-(1-p)^6=6\delta$ identifies $p$ uniquely on $(0,1)$ because its derivative is $6[p^5+(1-p)^5]>0$. An unknown orientation only exchanges $p$ and $1-p$. The event intensity $\nu$ is read directly from the physical timestamps. Every compatible model in this family then has the same microscopic rate
+$$
+\sigma_{\mathrm{hom}}=\nu(2p-1)\log[p/(1-p)].
+$$
+Since the actual generator is a member, this is the attained sharp infimum within the specified family. The full observable path divergence can simultaneously be strictly smaller, as shown above. This inference needs only four successive bits and the mean count per unit time. It uses the homogeneous generator hypothesis. The formula that identifies $p$ in Soga's six-color model and the dependence on the admissible model class in Damböck's work provide related precedents.
+
 ## Weak-drive bounds from finite paths
 
 At $b=0$ the score of a hidden $k$-passage path for parameter $b$ is $S$. For a word $w$ and an enhanced cell $c=(i,w,j)$ let

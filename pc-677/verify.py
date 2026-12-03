@@ -137,6 +137,8 @@ def report():
     short = by_word(cells(3))
     # Leading zero is implicit because the word length is fixed at four.
     assert short[int("0101", 2)][2:] == [1089, 361]
+    delta = Fraction(short[int("0101", 2)][2] - short[int("1010", 2)][2], N * 16**3)
+    assert 6 * delta == Fraction(3, 4)**6 - Fraction(1, 4)**6
     h = 12
     k = 2 * h
     full = cells(h)
@@ -163,6 +165,7 @@ def report():
         "binary_words": len(words),
         "endpoint_word_cells": len(full),
         "direct_path_cross_checks_pairs": [1, 3, 6],
+        "four_bit_probability_difference_p_3_4": str(delta),
         "weak_drive_fraction_lower_approx": float(weak_low),
         "weak_drive_fraction_upper_approx": float(weak_high),
         "p_3_4_nats_per_step_lower_approx": float(finite_low),
